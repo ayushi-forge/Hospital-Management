@@ -3,6 +3,7 @@
   "/appointments/page": "app/appointments/page.js",
   "/billing/page": "app/billing/page.js",
   "/dashboard/page": "app/dashboard/page.js",
+  "/doctors/page": "app/doctors/page.js",
   "/page": "app/page.js",
   "/patients/page": "app/patients/page.js"
 }
