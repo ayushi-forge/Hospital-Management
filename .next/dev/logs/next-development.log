@@ -1,0 +1,225 @@
+[00:00:01.424] Server  LOG      ✓ Ready in 1079ms
+[00:00:07.574] Server  LOG      ○ Compiling / ...
+[00:00:10.492] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:00:11.851] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:00:11.851] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:00:11.851] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/dashboard","route":"/dashboard"}
+[00:00:11.851] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","r":"","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763925887265}
+[00:00:11.851] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763925887265}
+[00:00:14.710] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763925890127}
+[00:00:17.325] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763925892736}
+[00:00:21.183] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/billing color: rgb(120, 120, 120) color: inherit {"dp":"/billing","o":"http://localhost:3000/billing","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763925896594}
+[00:00:25.012] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/appointments color: rgb(120, 120, 120) color: inherit {"dp":"/appointments","o":"http://localhost:3000/appointments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763925900428}
+[00:00:26.582] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/billing color: rgb(120, 120, 120) color: inherit {"dp":"/billing","o":"http://localhost:3000/billing","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763925901985}
+[00:00:27.808] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763925903213}
+[00:00:28.734] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/billing color: rgb(120, 120, 120) color: inherit {"dp":"/billing","o":"http://localhost:3000/billing","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763925904123}
+[00:00:30.148] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/appointments color: rgb(120, 120, 120) color: inherit {"dp":"/appointments","o":"http://localhost:3000/appointments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763925905543}
+[00:00:30.830] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/billing color: rgb(120, 120, 120) color: inherit {"dp":"/billing","o":"http://localhost:3000/billing","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763925906211}
+[00:00:32.997] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763925908409}
+[00:00:34.435] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/billing color: rgb(120, 120, 120) color: inherit {"dp":"/billing","o":"http://localhost:3000/billing","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763925909856}
+[00:00:36.990] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763925912403}
+[00:00:38.357] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/appointments color: rgb(120, 120, 120) color: inherit {"dp":"/appointments","o":"http://localhost:3000/appointments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763925913756}
+[00:00:41.028] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763925916435}
+[00:00:43.003] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/appointments color: rgb(120, 120, 120) color: inherit {"dp":"/appointments","o":"http://localhost:3000/appointments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763925918383}
+[00:00:49.900] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763925925312}
+[00:00:51.588] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763925927001}
+[00:03:23.008] Server  LOG      ✓ Compiled in 171ms
+[00:03:26.429] Server  LOG      ✓ Compiled in 413ms
+[00:03:28.087] Browser ERROR   uncaughtError: ReferenceError: handleSignup is not defined
+[00:03:36.173] Server  LOG      ✓ Compiled in 504ms
+[00:03:36.218] Server  WARN     ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+[00:03:37.556] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763926091966}
+[00:03:38.140] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:03:39.093] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="/Downloads...">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html lang="en">
+                          <body
+                            className="font-sans antialiased"
+-                           cz-shortcut-listen="true"
+                          >
+                  ...
+
+[00:03:39.093] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:03:39.093] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:03:39.093] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763926094308}
+[00:05:20.683] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:05:20.874] Browser ERROR   A tree hydrated but some attributes of the server rendered HTML didn't match the client properties. This won't be patched up. This can happen if a SSR-ed Client Component used:
+
+- A server/client branch `if (typeof window !== 'undefined')`.
+- Variable input such as `Date.now()` or `Math.random()` which changes each time it's called.
+- Date formatting in a user's locale which doesn't match the server.
+- External changing data without sending a snapshot of it along with the HTML.
+- Invalid HTML tag nesting.
+
+It can also happen if the client has a browser extension installed which messes with the HTML before React loaded.
+
+%s%s https://react.dev/link/hydration-mismatch 
+
+  ...
+    <HotReload globalError={[...]} webSocket={WebSocket} staticIndicatorState={{pathname:null, ...}}>
+      <AppDevOverlayErrorBoundary globalError={[...]}>
+        <ReplaySsrOnlyErrors>
+        <DevRootHTTPAccessFallbackBoundary>
+          <HTTPAccessFallbackBoundary notFound={<NotAllowedRootHTTPFallbackError>}>
+            <HTTPAccessFallbackErrorBoundary pathname="/" notFound={<NotAllowedRootHTTPFallbackError>} ...>
+              <RedirectBoundary>
+                <RedirectErrorBoundary router={{...}}>
+                  <Head>
+                  <__next_root_layout_boundary__>
+                    <SegmentViewNode type="layout" pagePath="/Downloads...">
+                      <SegmentTrieNode>
+                      <link>
+                      <script>
+                      <script>
+                      <script>
+                      <RootLayout>
+                        <html lang="en">
+                          <body
+                            className="font-sans antialiased"
+-                           cz-shortcut-listen="true"
+                          >
+                  ...
+
+[00:05:20.874] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:05:20.875] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:05:20.875] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763926196291}
+[00:09:46.679] Server  LOG      ✓ Compiled in 2s
+[00:09:50.089] Browser ERROR   ./Downloads/hospital-management-system/components/login-page.tsx:56:19
+Parsing ecmascript source code failed
+  54 |                 <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm3.5-9h-2.5v2.5h-2v-2.5H8v-2h2.5V8h2v2.5h2.5z" />
+  55 |               </svg>
+> 56 |             </div>
+     |                   ^
+> 57 |             <h1 className="text-3xl font-bold text-foreground">MediCare Hub</h1>
+     | ^^^^^^^^^^^^^
+  58 |             <p className="text-muted-foreground mt-2">Hospital Management System</p>
+  59 |           </div>
+  60 |
+
+Expected '</', got 'jsx text (
+            )'
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/hospital-management-system/components/login-page.tsx [Client Component Browser]
+    ./Downloads/hospital-management-system/app/page.tsx [Client Component Browser]
+    ./Downloads/hospital-management-system/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/hospital-management-system/components/login-page.tsx [Client Component SSR]
+    ./Downloads/hospital-management-system/app/page.tsx [Client Component SSR]
+    ./Downloads/hospital-management-system/app/page.tsx [Server Component]
+[00:09:52.757] Server  LOG      ✓ Compiled in 857ms
+[00:09:56.038] Server  LOG      ✓ Compiled in 207ms
+[00:09:57.098] Browser ERROR   ./Downloads/hospital-management-system/components/login-page.tsx:100:19
+Parsing ecmascript source code failed
+   98 |                   aria-label={showPassword ? "Hide password" : "Show password"}
+   99 |                 >
+> 100 |             </div>
+      |                   ^
+> 101 |
+      | ^
+> 102 |             {/* Forgot Password Link */}
+      | ^^^^^^^^^^^^^
+  103 |             <div className="text-right">
+  104 |               <a href="#" className="text-sm text-primary hover:underline">
+  105 |                 Forgot password?
+
+Expected '</', got 'jsx text (
+
+            )'
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/hospital-management-system/components/login-page.tsx [Client Component Browser]
+    ./Downloads/hospital-management-system/app/page.tsx [Client Component Browser]
+    ./Downloads/hospital-management-system/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/hospital-management-system/components/login-page.tsx [Client Component SSR]
+    ./Downloads/hospital-management-system/app/page.tsx [Client Component SSR]
+    ./Downloads/hospital-management-system/app/page.tsx [Server Component]
+[00:09:57.837] Server  LOG      ✓ Compiled in 124ms
+[00:09:58.088] Browser ERROR   ./Downloads/hospital-management-system/components/login-page.tsx:106:19
+Parsing ecmascript source code failed
+  104 |
+  105 |                 Forgot password?
+> 106 |               </a>
+      |                   ^
+> 107 |             </div>
+      | ^^^^^^^^^^^^^
+  108 |
+  109 |           {/* Login Button */}
+  110 |           <Button type="submit" className="w-full h-10 bg-primary hover:bg-primary/90" disabled={loading}>
+
+Expected '</', got 'jsx text (
+            )'
+
+Import traces:
+  Client Component Browser:
+    ./Downloads/hospital-management-system/components/login-page.tsx [Client Component Browser]
+    ./Downloads/hospital-management-system/app/page.tsx [Client Component Browser]
+    ./Downloads/hospital-management-system/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./Downloads/hospital-management-system/components/login-page.tsx [Client Component SSR]
+    ./Downloads/hospital-management-system/app/page.tsx [Client Component SSR]
+    ./Downloads/hospital-management-system/app/page.tsx [Server Component]
+[00:10:00.961] Server  LOG      ✓ Compiled in 171ms
+[00:10:13.026] Server  LOG      ✓ Compiled in 203ms
+[00:11:42.250] Browser INFO    %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold
+[00:11:42.543] Browser LOG     %c[Vercel Web Analytics]%c Debug mode is enabled by default in development. No requests will be sent to the server. color: rgb(120, 120, 120) color: inherit
+[00:11:42.543] Browser LOG     %c[Vercel Web Analytics]%c Running queued event color: rgb(120, 120, 120) color: inherit pageview {"path":"/","route":"/"}
+[00:11:42.543] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763926577974}
+[00:12:08.183] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763926603593}
+[00:12:15.031] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/billing color: rgb(120, 120, 120) color: inherit {"dp":"/billing","o":"http://localhost:3000/billing","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763926610456}
+[00:12:19.232] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/appointments color: rgb(120, 120, 120) color: inherit {"dp":"/appointments","o":"http://localhost:3000/appointments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763926614659}
+[00:12:20.882] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/billing color: rgb(120, 120, 120) color: inherit {"dp":"/billing","o":"http://localhost:3000/billing","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763926616275}
+[00:12:23.315] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/about color: rgb(120, 120, 120) color: inherit {"dp":"/about","o":"http://localhost:3000/about","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763926618734}
+[00:12:29.171] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763926624601}
+[00:12:31.298] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/ color: rgb(120, 120, 120) color: inherit {"dp":"/","o":"http://localhost:3000/","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763926626729}
+[00:12:49.676] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763926645088}
+[00:12:55.292] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/billing color: rgb(120, 120, 120) color: inherit {"dp":"/billing","o":"http://localhost:3000/billing","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763926650717}
+[00:12:56.273] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/appointments color: rgb(120, 120, 120) color: inherit {"dp":"/appointments","o":"http://localhost:3000/appointments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763926651664}
+[00:12:57.436] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/billing color: rgb(120, 120, 120) color: inherit {"dp":"/billing","o":"http://localhost:3000/billing","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763926652836}
+[00:12:58.656] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763926654083}
+[00:13:00.110] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/appointments color: rgb(120, 120, 120) color: inherit {"dp":"/appointments","o":"http://localhost:3000/appointments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763926655515}
+[00:13:01.746] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763926657166}
+[00:13:03.693] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/appointments color: rgb(120, 120, 120) color: inherit {"dp":"/appointments","o":"http://localhost:3000/appointments","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763926659091}
+[00:13:04.969] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763926660383}
+[00:13:06.665] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/patients color: rgb(120, 120, 120) color: inherit {"dp":"/patients","o":"http://localhost:3000/patients","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763926662097}
+[00:13:09.010] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763926664418}
+[00:13:10.338] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/patients color: rgb(120, 120, 120) color: inherit {"dp":"/patients","o":"http://localhost:3000/patients","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763926665723}
+[00:13:11.889] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763926667299}
+[00:13:13.008] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/billing color: rgb(120, 120, 120) color: inherit {"dp":"/billing","o":"http://localhost:3000/billing","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763926668437}
+[00:13:22.826] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763926678248}
+[00:13:23.972] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/billing color: rgb(120, 120, 120) color: inherit {"dp":"/billing","o":"http://localhost:3000/billing","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763926679377}
+[00:13:25.091] Browser LOG     %c[Vercel Web Analytics]%c [pageview] http://localhost:3000/dashboard color: rgb(120, 120, 120) color: inherit {"dp":"/dashboard","o":"http://localhost:3000/dashboard","sdkn":"@vercel/analytics/next","sdkv":"1.5.0","sv":"0.1.3","ts":1763926680510}
